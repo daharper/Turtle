@@ -4,7 +4,7 @@ Simple turtle application to test and demonstrate Aptus Dynamic Dispatch on Wind
 Developed with Delphi 13.2
 
 ## Dependencies
-Requires the excellent open source editor [TTextPro](https://github.com/TextEditorPro/TTextEditor)
+Requires the excellent open source editor [TTextEditorPro](https://github.com/TextEditorPro/TTextEditor)
 Install the FMX group package and add the FMX source folder to the library paths.
 
 ## Aptus
