@@ -8,4 +8,4 @@ Requires the excellent open source editor [TTextEditorPro](https://github.com/Te
 Install the FMX group package and add the FMX source folder to the library paths.
 
 ## Aptus
-For more informaiton on the Aptus framework, please see [here](https://delphitnt.com/post/121)
+For more informaiton on the Aptus framework, please see [here](https://delphitnt.com/category/11)
