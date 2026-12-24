@@ -1,0 +1,333 @@
+object MainForm: TMainForm
+  Left = 0
+  Top = 0
+  BorderStyle = Single
+  Caption = 'Turtle (Aptus 0.1)'
+  ClientHeight = 954
+  ClientWidth = 1389
+  Position = ScreenCenter
+  StyleBook = MainModule.MainStyleBook
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  OnShow = FormShow
+  DesignerMasterStyle = 0
+  object MainStatusBar: TStatusBar
+    Position.Y = 910.000000000000000000
+    ShowSizeGrip = False
+    Size.Width = 1389.000000000000000000
+    Size.Height = 44.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 1
+    object lblStatus: TLabel
+      Align = Client
+      Margins.Left = 8.000000000000000000
+      Margins.Top = 4.000000000000000000
+      Margins.Right = 8.000000000000000000
+      Margins.Bottom = 4.000000000000000000
+      Size.Width = 1373.000000000000000000
+      Size.Height = 36.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.WordWrap = False
+    end
+  end
+  object rectClient: TRectangle
+    Align = Client
+    Fill.Color = claNull
+    HitTest = False
+    Padding.Left = 32.000000000000000000
+    Padding.Top = 32.000000000000000000
+    Padding.Right = 32.000000000000000000
+    Padding.Bottom = 32.000000000000000000
+    Size.Width = 1389.000000000000000000
+    Size.Height = 866.000000000000000000
+    Size.PlatformDefault = False
+    Stroke.Kind = None
+    YRadius = 8.000000000000000000
+    inline CommandsFrame: TCommandsFrame
+      Position.X = 32.000000000000000000
+      Position.Y = 32.000000000000000000
+      Size.Width = 500.000000000000000000
+      Size.Height = 808.000000000000000000
+      Size.PlatformDefault = False
+      inherited Rectangle1: TRectangle
+        inherited Editor: TTextEditor
+          Fonts.Text.Size = 18.000000000000000000
+        end
+      end
+    end
+    inline CanvasFrame: TCanvasFrame
+      Position.X = 550.000000000000000000
+      Position.Y = 32.000000000000000000
+      Size.Width = 808.000000000000000000
+      Size.Height = 808.000000000000000000
+      Size.PlatformDefault = False
+    end
+  end
+  object MainToolBar: TToolBar
+    Size.Width = 1389.000000000000000000
+    Size.Height = 44.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 0
+    object sbNew: TSpeedButton
+      Align = Left
+      Hint = 'New'
+      Margins.Left = 4.000000000000000000
+      Margins.Top = 4.000000000000000000
+      Margins.Right = 4.000000000000000000
+      Margins.Bottom = 4.000000000000000000
+      Position.X = 4.000000000000000000
+      Position.Y = 4.000000000000000000
+      Size.Width = 36.000000000000000000
+      Size.Height = 36.000000000000000000
+      Size.PlatformDefault = False
+      ParentShowHint = False
+      ShowHint = True
+      OnClick = sbNewClick
+      object sbiNew: TGlyph
+        Align = Center
+        Size.Width = 24.000000000000000000
+        Size.Height = 24.000000000000000000
+        Size.PlatformDefault = False
+        ImageIndex = 4
+        Images = MainModule.ilMain
+      end
+    end
+    object sbSave: TSpeedButton
+      Align = Left
+      Hint = 'Save'
+      Margins.Left = 4.000000000000000000
+      Margins.Top = 4.000000000000000000
+      Margins.Right = 4.000000000000000000
+      Margins.Bottom = 4.000000000000000000
+      Position.X = 92.000000000000000000
+      Position.Y = 4.000000000000000000
+      Size.Width = 36.000000000000000000
+      Size.Height = 36.000000000000000000
+      Size.PlatformDefault = False
+      ParentShowHint = False
+      ShowHint = True
+      OnClick = sbSaveClick
+      object sbiSave: TGlyph
+        Align = Center
+        Size.Width = 24.000000000000000000
+        Size.Height = 24.000000000000000000
+        Size.PlatformDefault = False
+        ImageIndex = 3
+        Images = MainModule.ilMain
+      end
+    end
+    object sbOpen: TSpeedButton
+      Align = Left
+      Hint = 'Open'
+      Margins.Left = 4.000000000000000000
+      Margins.Top = 4.000000000000000000
+      Margins.Right = 4.000000000000000000
+      Margins.Bottom = 4.000000000000000000
+      Position.X = 48.000000000000000000
+      Position.Y = 4.000000000000000000
+      Size.Width = 36.000000000000000000
+      Size.Height = 36.000000000000000000
+      Size.PlatformDefault = False
+      ParentShowHint = False
+      ShowHint = True
+      OnClick = sbOpenClick
+      object sbiOpen: TGlyph
+        Align = Center
+        Size.Width = 24.000000000000000000
+        Size.Height = 24.000000000000000000
+        Size.PlatformDefault = False
+        ImageIndex = 0
+        Images = MainModule.ilMain
+      end
+    end
+    object sbClear: TSpeedButton
+      Align = Left
+      Hint = 'Clear Commands'
+      Margins.Left = 4.000000000000000000
+      Margins.Top = 4.000000000000000000
+      Margins.Right = 4.000000000000000000
+      Margins.Bottom = 4.000000000000000000
+      Position.X = 256.000000000000000000
+      Position.Y = 4.000000000000000000
+      Size.Width = 36.000000000000000000
+      Size.Height = 36.000000000000000000
+      Size.PlatformDefault = False
+      ParentShowHint = False
+      ShowHint = True
+      OnClick = sbClearClick
+      object sbiClear: TGlyph
+        Align = Center
+        Size.Width = 24.000000000000000000
+        Size.Height = 24.000000000000000000
+        Size.PlatformDefault = False
+        ImageIndex = 1
+        Images = MainModule.ilMain
+      end
+    end
+    object sbRun: TSpeedButton
+      Align = Left
+      Hint = 'Run Commands'
+      Margins.Left = 36.000000000000000000
+      Margins.Top = 4.000000000000000000
+      Margins.Right = 4.000000000000000000
+      Margins.Bottom = 4.000000000000000000
+      Position.X = 212.000000000000000000
+      Position.Y = 4.000000000000000000
+      Size.Width = 36.000000000000000000
+      Size.Height = 36.000000000000000000
+      Size.PlatformDefault = False
+      ParentShowHint = False
+      ShowHint = True
+      OnClick = sbRunClick
+      object sbiRun: TGlyph
+        Align = Center
+        Size.Width = 24.000000000000000000
+        Size.Height = 24.000000000000000000
+        Size.PlatformDefault = False
+        ImageIndex = 2
+        Images = MainModule.ilMain
+      end
+    end
+    object sbImage: TSpeedButton
+      Align = Left
+      Hint = 'Export Image'
+      Margins.Left = 4.000000000000000000
+      Margins.Top = 4.000000000000000000
+      Margins.Right = 4.000000000000000000
+      Margins.Bottom = 4.000000000000000000
+      Position.X = 136.000000000000000000
+      Position.Y = 4.000000000000000000
+      Size.Width = 36.000000000000000000
+      Size.Height = 36.000000000000000000
+      Size.PlatformDefault = False
+      ParentShowHint = False
+      ShowHint = True
+      OnClick = sbImageClick
+      object sbiImage: TGlyph
+        Align = Center
+        Size.Width = 24.000000000000000000
+        Size.Height = 24.000000000000000000
+        Size.PlatformDefault = False
+        ImageIndex = 5
+        Images = MainModule.ilMain
+      end
+    end
+    object sbSpiral: TSpeedButton
+      Align = Left
+      Hint = 'Spiral '
+      Margins.Left = 36.000000000000000000
+      Margins.Top = 4.000000000000000000
+      Margins.Right = 4.000000000000000000
+      Margins.Bottom = 4.000000000000000000
+      Position.X = 332.000000000000000000
+      Position.Y = 4.000000000000000000
+      Size.Width = 36.000000000000000000
+      Size.Height = 36.000000000000000000
+      Size.PlatformDefault = False
+      ParentShowHint = False
+      ShowHint = True
+      OnClick = DemoClick
+      object sbiSpiral: TGlyph
+        Align = Center
+        Size.Width = 24.000000000000000000
+        Size.Height = 24.000000000000000000
+        Size.PlatformDefault = False
+        ImageIndex = 6
+        Images = MainModule.ilMain
+      end
+    end
+    object sbAptus: TSpeedButton
+      Tag = 3
+      Align = Left
+      Hint = 'Aptus'
+      Margins.Left = 4.000000000000000000
+      Margins.Top = 4.000000000000000000
+      Margins.Right = 4.000000000000000000
+      Margins.Bottom = 4.000000000000000000
+      Position.X = 464.000000000000000000
+      Position.Y = 4.000000000000000000
+      Size.Width = 36.000000000000000000
+      Size.Height = 36.000000000000000000
+      Size.PlatformDefault = False
+      ParentShowHint = False
+      ShowHint = True
+      OnClick = DemoClick
+      object sbiAptus: TGlyph
+        Align = Center
+        Size.Width = 24.000000000000000000
+        Size.Height = 24.000000000000000000
+        Size.PlatformDefault = False
+        ImageIndex = 9
+        Images = MainModule.ilMain
+      end
+    end
+    object sbStar: TSpeedButton
+      Tag = 2
+      Align = Left
+      Hint = 'Star'
+      Margins.Left = 4.000000000000000000
+      Margins.Top = 4.000000000000000000
+      Margins.Right = 4.000000000000000000
+      Margins.Bottom = 4.000000000000000000
+      Position.X = 420.000000000000000000
+      Position.Y = 4.000000000000000000
+      Size.Width = 36.000000000000000000
+      Size.Height = 36.000000000000000000
+      Size.PlatformDefault = False
+      ParentShowHint = False
+      ShowHint = True
+      OnClick = DemoClick
+      object sbiStar: TGlyph
+        Align = Center
+        Size.Width = 24.000000000000000000
+        Size.Height = 24.000000000000000000
+        Size.PlatformDefault = False
+        ImageIndex = 8
+        Images = MainModule.ilMain
+      end
+    end
+    object sbRosetta: TSpeedButton
+      Tag = 1
+      Align = Left
+      Hint = 'Rosetta'
+      Margins.Left = 4.000000000000000000
+      Margins.Top = 4.000000000000000000
+      Margins.Right = 4.000000000000000000
+      Margins.Bottom = 4.000000000000000000
+      Position.X = 376.000000000000000000
+      Position.Y = 4.000000000000000000
+      Size.Width = 36.000000000000000000
+      Size.Height = 36.000000000000000000
+      Size.PlatformDefault = False
+      ParentShowHint = False
+      ShowHint = True
+      OnClick = DemoClick
+      object sbiRosetta: TGlyph
+        Align = Center
+        Size.Width = 24.000000000000000000
+        Size.Height = 24.000000000000000000
+        Size.PlatformDefault = False
+        ImageIndex = 7
+        Images = MainModule.ilMain
+      end
+    end
+  end
+  object SaveDialog: TSaveDialog
+    DefaultExt = 'txt'
+    FileName = 'Untitled.txt'
+    Filter = 'Text files (*.txt)|*.txt'
+    Options = [ofHideReadOnly, ofNoChangeDir, ofEnableSizing]
+    Title = 'Save Turtle Commands'
+    Left = 564
+    Top = 888
+  end
+  object OpenDialog: TOpenDialog
+    DefaultExt = 'txt'
+    Filter = 'Text files (*.txt)|*.txt'
+    Options = [ofHideReadOnly, ofNoChangeDir, ofEnableSizing]
+    Title = 'Load Turtle Commands'
+    Left = 472
+    Top = 892
+  end
+end

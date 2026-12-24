@@ -1,0 +1,93 @@
+object PromptForm: TPromptForm
+  Left = 0
+  Top = 0
+  BorderIcons = []
+  BorderStyle = Single
+  ClientHeight = 144
+  ClientWidth = 362
+  Position = MainFormCenter
+  StyleBook = MainModule.MainStyleBook
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object recYes: TRectangle
+    Fill.Color = x0DFFFFFF
+    Position.X = 237.000000000000000000
+    Position.Y = 104.000000000000000000
+    Size.Width = 50.000000000000000000
+    Size.Height = 24.000000000000000000
+    Size.PlatformDefault = False
+    Stroke.Color = xFF151920
+    XRadius = 8.000000000000000000
+    YRadius = 8.000000000000000000
+    OnClick = recYesClick
+    OnMouseEnter = recYesMouseEnter
+    OnMouseLeave = recYesMouseLeave
+    object Label3: TLabel
+      Align = Center
+      StyledSettings = [Family, Size, Style]
+      Size.Width = 20.000000000000000000
+      Size.Height = 16.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.FontColor = xFF909BAD
+      Text = 'Yes'
+      TabOrder = 0
+      object YesGlowEffect: TGlowEffect
+        Softness = 0.400000005960464500
+        GlowColor = claGold
+        Opacity = 0.899999976158142100
+        Enabled = False
+      end
+    end
+  end
+  object recNo: TRectangle
+    Fill.Color = x0DFFFFFF
+    Position.X = 295.000000000000000000
+    Position.Y = 104.000000000000000000
+    Size.Width = 50.000000000000000000
+    Size.Height = 24.000000000000000000
+    Size.PlatformDefault = False
+    Stroke.Color = xFF151920
+    XRadius = 8.000000000000000000
+    YRadius = 8.000000000000000000
+    OnClick = recNoClick
+    OnMouseEnter = recNoMouseEnter
+    OnMouseLeave = recNoMouseLeave
+    object Label4: TLabel
+      Align = Center
+      StyledSettings = [Family, Size, Style]
+      Size.Width = 20.000000000000000000
+      Size.Height = 16.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.FontColor = xFF909BAD
+      Text = 'No'
+      TabOrder = 0
+      object NoGlowEffect: TGlowEffect
+        Softness = 0.400000005960464500
+        GlowColor = claGold
+        Opacity = 0.899999976158142100
+        Enabled = False
+      end
+    end
+  end
+  object Layout1: TLayout
+    Position.X = 16.000000000000000000
+    Position.Y = 24.000000000000000000
+    Size.Width = 329.000000000000000000
+    Size.Height = 50.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 2
+    object lblPrompt: TLabel
+      Align = Client
+      StyledSettings = [Family, Size, Style]
+      Size.Width = 329.000000000000000000
+      Size.Height = 50.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.FontColor = xFF909BAD
+      TextSettings.VertAlign = Leading
+      Text = 'lblPrompt'
+      TabOrder = 0
+    end
+  end
+end

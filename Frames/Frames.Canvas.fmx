@@ -1,0 +1,33 @@
+object CanvasFrame: TCanvasFrame
+  Size.Width = 808.000000000000000000
+  Size.Height = 808.000000000000000000
+  Size.PlatformDefault = False
+  object Rectangle1: TRectangle
+    Align = Client
+    Fill.Color = xFF182432
+    Padding.Left = 4.000000000000000000
+    Padding.Top = 4.000000000000000000
+    Padding.Right = 4.000000000000000000
+    Padding.Bottom = 4.000000000000000000
+    Size.Width = 808.000000000000000000
+    Size.Height = 808.000000000000000000
+    Size.PlatformDefault = False
+    XRadius = 4.000000000000000000
+    YRadius = 4.000000000000000000
+    object SkiaPaintBox: TSkPaintBox
+      Align = Client
+      Size.Width = 800.000000000000000000
+      Size.Height = 800.000000000000000000
+      Size.PlatformDefault = False
+      OnDraw = SkiaPaintBoxDraw
+    end
+  end
+  object ExportDialog: TSaveDialog
+    DefaultExt = 'pgn'
+    FileName = 'Untitled.pgn'
+    Filter = 'Image files (*.png)|*.png'
+    Options = [ofHideReadOnly, ofNoChangeDir, ofEnableSizing]
+    Left = 392
+    Top = 532
+  end
+end
